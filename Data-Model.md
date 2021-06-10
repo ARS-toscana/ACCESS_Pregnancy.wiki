@@ -1,6 +1,28 @@
 The ACCESS Pregnancy Algorithm is composed of multiple steps. In each step, one or more datasets are required as input and one or more new datasets are produced as output. This page described the data models of such datasets.
 
 
+<!--## <a name="main_list"></a> Main datasets-->
+
+<ul>
+<li><a href="#D4_pregnancy_outcome">D4_pregnancy_outcome</a></li>
+</ul>
+
+
+
+<br>
+<br>
+<br>
+<a name="D4_pregnancy_outcome"></a><hr />
+<br>
+<br>
+<br>
+
+### D4_pregnancy_outcome
+
+This dataset collects the presence of 11 different outcomes in pregnancies
+
+**unit of observation**: each row correspond to a pregnancy.
+
 
 | Variable   name                                         | Description         | Type    | Vocabulary                                                         | Notes |
 |---------------------------------------------------------|---------------------|---------|--------------------------------------------------------------------|-------|
