@@ -1,1 +1,17 @@
 The ACCESS Pregnancy Algorithm is composed of multiple steps. In each step, one or more datasets are required as input and one or more new datasets are produced as output. This page described the data models of such datasets.
+
+
+
+| Variable   name                                         | Description         | Type    | Vocabulary                                                         | Notes |
+|---------------------------------------------------------|---------------------|---------|--------------------------------------------------------------------|-------|
+| Gestational diabetes                                    | name of the outcome | integer | 0 = the outcome is not present; <br> 1 = the outcome is   present  |       |
+| Pre-eclampsia                                           | name of the outcome | integer | 0 = the outcome is not present; <br> 1 = the outcome is   present  |       |
+| Maternal death                                          | name of the outcome | integer | 0 = the outcome is not present; <br> 1 = the outcome is   present  |       |
+| Fetal growth restriction (maternal)                     | name of the outcome | integer | 0 = the outcome is not present; <br> 1 = the outcome is   present  |       |
+| Stilbirth (maternal)                                    | name of the outcome | integer | 0 = the outcome is not present; <br> 1 = the outcome is   present  |       |
+| Preterm birth (maternal)                                | name of the outcome | integer | 0 = the outcome is not present; <br> 1 = the outcome is   present  |       |
+| Termination of pregnancy for fetal   anomaly (maternal) | name of the outcome | integer | 0 = the outcome is not present; <br> 1 = the outcome is   present  |       |
+| Induced abortion                                        | name of the outcome | integer | 0 = the outcome is not present; <br> 1 = the outcome is   present  |       |
+| Major congenital anomalies                              | name of the outcome | integer | 0 = the outcome is not present; <br> 1 = the outcome is   present  |       |
+| Microencephaly                                          | name of the outcome | integer | 0 = the outcome is not present; <br> 1 = the outcome is   present  |       |
+| Neonatal death (within 28 days of life)                 | name of the outcome | integer | 0 = the outcome is not present; <br> 1 = the outcome is   present  |       |
